@@ -1,0 +1,13 @@
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+statsmodels
+scanpy
+anndata
+pillow
+torch
+scvi-tools
+cell2location
+gseapy
